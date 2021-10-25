@@ -3,7 +3,7 @@
 ## Directory-Content based
 These versions have a `.prk` master “directory” file, which tells which subsequent `.prkc` file the archived file is in.
 
-* [V1](“prk/v1”)
+* [V1](prk V1)
 
 ## Single-File Based
 These versions are self-contained, and don’t have any `.prkc` files
