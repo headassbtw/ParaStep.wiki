@@ -1,1 +1,1 @@
-* [`.prk` Archive Format](prk)
+* [`.prk` Archive Format](PRK Archive)
