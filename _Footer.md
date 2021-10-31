@@ -1,0 +1,1 @@
+## This is a side project I work on in my spare time to my spare time. It isn't, and will likely never will be, a polished and fully working game. Please do not treat it and judge it as such.
